@@ -73,6 +73,7 @@ shows nothing without them.
 | J | Jump scare |
 | 1–4 or click | Pick a riddle answer (while the riddle is open); Esc closes it |
 | Enter | Keep exploring after the win screen |
+| F10 | Evaluation panel: live FPS/dt/speed, interaction range test, lights, view (see `EVALUATION.md`) |
 | I | Show / hide controls |
 | ESC | Quit |
 
